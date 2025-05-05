@@ -18,23 +18,7 @@ Created a new Unity project selecting the 3D Core template.
 
 2. Structuring the project:
 
-Assets->
-
-  Meshes
-
-  Render->
-
-    Scenes
-
-    Scripts->
-
-      Data Types
-
-      Helpers
-
-      Render Types
-
-      Shaders
+Assets/Render/Scripts/Data Types, Helpers, Render Types, Shaders
 
 ## **Performance Tracking**
 
