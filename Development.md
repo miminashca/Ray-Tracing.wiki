@@ -58,6 +58,7 @@ And finally - Depth of Field:
 <img width="500" alt="Снимок экрана 2025-05-05 в 16 39 13" src="https://github.com/user-attachments/assets/7129087b-3a53-4927-b5ad-159bfff7e646" />
 
 That rounds-up the process of implementing my slow but beautiful ray-tracer in Unity :).
+I didn't count exact hours - but I spent ~60 hours (4 days) on this (including this documentation, analysis, evaluation).
 
 For future perspective - I am planning on optimising it, and adding more complex features (maybe subsurface scattering?). It will be pretty easy to iterate on this project - all code is modular, well structured and commented - to put it short - ready for future experiments! I will read next parts of book and watch a follow-up tutorial by Sebastian, and hopefully that will lead me to even more impressive results. 
 
