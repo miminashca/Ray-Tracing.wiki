@@ -53,10 +53,12 @@ Note: my laptop will be on charge at all times.
 
 **Unity Built-In:**
 Render Time: 2.4ms (424 FPS)
+
 Memory Usage: 254 MB
 
 **Ray Tracing:**
 Render Time: 38.9ms (25.7 FPS) — ~16× slower
+
 Memory Usage: 278 MB — ~9% higher
 
 **Result:** Even with the simplest scene, ray tracing introduces significant performance overhead. The FPS drops drastically despite the same number of triangles (3k). This shows the cost of ray tracing’s physically accurate lighting model, even when geometry is minimal.
