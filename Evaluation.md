@@ -24,6 +24,9 @@ To perform the evaluation, two scenarios were defined:
 
 **Unity Stats Window:** Offers quick runtime insights into FPS and triangles count.
 
+## **Hardware Used**
+gggg
+
 ## **Test Scene setup**
 
 I made a scene ("TestScene"), where I conducted my evaluation. **It contains:**
