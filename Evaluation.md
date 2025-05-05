@@ -25,7 +25,11 @@ To perform the evaluation, two scenarios were defined:
 **Unity Stats Window:** Offers quick runtime insights into FPS and triangles count.
 
 ## **Hardware Used**
-gggg
+
+LENOVO LOQ 15APH8 - 15.6 inch - AMD Ryzen 7 - 16 GB - 512 GB - GeForce RTX 4060
+
+<img width="300" alt="Снимок экрана 2025-05-05 в 22 36 06" src="https://github.com/user-attachments/assets/3d189e7d-e921-4fd5-a8d4-545395318a77" />
+
 
 ## **Test Scene setup**
 
