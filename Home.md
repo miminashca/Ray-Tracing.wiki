@@ -24,8 +24,8 @@ Feel free to navigate through the pages to get detailed information about each a
 
 ###  **[Setup](https://github.com/miminashca/Ray-Tracing/wiki/Setup)**
 
-###  **Development & Git Report**
+###  **[Development & Git Report](https://github.com/miminashca/Ray-Tracing/wiki/Development-&-Git-Report)**
 
-###  **Evaluation**
+###  **[Evaluation](https://github.com/miminashca/Ray-Tracing/wiki/Evaluation)**
 
-###  **Resources**
+###  **[Resources](https://github.com/miminashca/Ray-Tracing/wiki/Resources)**
