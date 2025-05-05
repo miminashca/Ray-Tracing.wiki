@@ -4,7 +4,7 @@ This page documents my project's step-by-step development journey.
 
 ## **Development Timeline and Progress**
 
-Throughout the project, I followed [Sebastian Lague's "Coding Adventure: Ray Tracing"](https://www.youtube.com/watch?v=Qz0KTGYJtUk) tutorial on YouTube, supplemented by insights from the book ["Ray Tracing in One Weekend" by Peter Shirley](https://raytracing.github.io/books/RayTracingInOneWeekend.html).
+Throughout the project, I followed [Sebastian Lague's "Coding Adventure: Ray Tracing"](https://www.youtube.com/watch?v=Qz0KTGYJtUk) tutorial on YouTube, supported by insights from the book ["Ray Tracing in One Weekend" by Peter Shirley](https://raytracing.github.io/books/RayTracingInOneWeekend.html).
 
 ### **Initial Setup**
 <img width="300" alt="Снимок экрана 2025-05-04 в 16 39 23" src="https://github.com/user-attachments/assets/8cdc6402-f33e-4de5-a3c7-2bc5c00512dd" />
