@@ -65,10 +65,12 @@ Memory Usage: 278 MB — ~9% higher
 
 **Unity Built-In:**
 Render Time: 2.6ms (381 FPS)
+
 Memory Usage: 255 MB
 
 **Ray Tracing:**
 Render Time: 70.9ms (14.1 FPS) — ~27× slower
+
 Memory Usage: 280 MB — ~10% higher
 
 **Result:** Adding lights and objects worsens performance more steeply for ray tracing. Despite fewer triangles (12.3k vs 15.9k), the ray-traced version is significantly slower, suggesting ray count, bounce handling, and lighting computations are the main bottlenecks.
