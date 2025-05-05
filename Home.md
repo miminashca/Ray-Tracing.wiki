@@ -2,7 +2,6 @@
 <img width="1400" alt="Снимок экрана 2025-05-05 в 16 39 13" src="https://github.com/user-attachments/assets/1616b2a1-3d42-4836-9390-456d17f1f113" />
 <img width="1400" alt="Снимок экрана 2025-05-06 в 01 18 46" src="https://github.com/user-attachments/assets/5f356b11-c4b9-4320-974a-148a586f497a" />
 
-
 Welcome to the documentation Wiki for my Creative Media & Game Technologies (CMGT) "Tool / Technology / Technique" assignment. This project focuses on creating custom Ray-Tracing shader, evaluating and comparing it against Unity's built-in rendering pipeline.
 
 ## **Project Goal**
