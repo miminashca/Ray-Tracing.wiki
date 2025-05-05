@@ -1,6 +1,6 @@
 # **Development**
 
-This page documents my project's step-by-step development journey, version control practices, and workflow using Git and GitHub.
+This page documents my project's step-by-step development journey.
 
 ## **Development Timeline and Progress**
 
