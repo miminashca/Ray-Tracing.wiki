@@ -28,4 +28,6 @@ Feel free to navigate through the pages to get detailed information about each a
 
 ###  **[Evaluation](https://github.com/miminashca/Ray-Tracing/wiki/Evaluation)**
 
+###  **[Justification](https://github.com/miminashca/Ray-Tracing/wiki/Justification)**
+
 ###  **[Resources](https://github.com/miminashca/Ray-Tracing/wiki/Resources)**
