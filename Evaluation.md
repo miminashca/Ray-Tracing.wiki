@@ -37,5 +37,7 @@ I made a scene ("TestScene"), where I conducted my evaluation. **It contains:**
 
 Each test-session takes same time for the clarity of testing. I run the setup for 30s straight each iteration. After that - I note down the stats, and process them.
 
+Note: my laptop will be on charge at all times.
+
 
 ## **Results**
