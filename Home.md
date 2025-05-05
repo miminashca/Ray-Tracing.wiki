@@ -5,7 +5,7 @@
 
 Welcome to the documentation Wiki for my Creative Media & Game Technologies (CMGT) "Tool / Technology / Technique" assignment. This project focuses on creating custom Ray-Tracing shader, evaluating and comparing it against Unity's built-in rendering pipeline.
 
-# **Project Goal**
+## **Project Goal**
 
 The main objective of this project is to assess performance and image quality differences between:
 
@@ -15,11 +15,11 @@ Unity’s built-in rendering pipeline
 
 These metrics are evaluated across scenes of increasing complexity in terms of geometry (triangle count).
 
-# **Evaluation Proposal**
+## **Evaluation Proposal**
 
 "Evaluate performance and image-quality differences between a custom ray tracer (C#/HLSL) and Unity’s built-in Renderer across increasing scene and mesh complexity using Unity Profiler and Stats."
 
-#  **Wiki Contents**
+##  **Wiki Contents**
 Feel free to navigate through the pages to get detailed information about each aspect of this assignment, from technical implementation to performance analyses.
 
 ###  **[Setup](https://github.com/miminashca/Ray-Tracing/wiki/Setup)**
