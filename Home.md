@@ -22,7 +22,7 @@ These metrics are evaluated across scenes of increasing complexity in terms of g
 #  **Wiki Contents**
 Feel free to navigate through the pages to get detailed information about each aspect of this assignment, from technical implementation to performance analyses.
 
-###  **Setup**
+###  **[Setup](https://github.com/miminashca/Ray-Tracing/wiki/Setup)**
 
 ###  **Development & Git Report**
 
