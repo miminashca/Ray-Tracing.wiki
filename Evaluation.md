@@ -25,6 +25,7 @@ To perform the evaluation, two scenarios were defined:
 **Unity Stats Window:** Offers quick runtime insights into FPS and triangles count.
 
 ## **Hardware Used**
+(I couldn't test it on MacBook - Unity's GPU profiler said it's not going to work there. So I borrowed my friend's Windows laptop)
 
 LENOVO LOQ 15APH8 - 15.6 inch - AMD Ryzen 7 - 16 GB - 512 GB - GeForce RTX 4060
 
