@@ -52,11 +52,13 @@ Note: my laptop will be on charge at all times.
 ### **Iteration 1 (1 cube, 1 plane, 1 directional light)**
 
 **Unity Built-In:**
+
 Render Time: 2.4ms (424 FPS)
 
 Memory Usage: 254 MB
 
 **Ray Tracing:**
+
 Render Time: 38.9ms (25.7 FPS) — ~16× slower
 
 Memory Usage: 278 MB — ~9% higher
@@ -66,11 +68,13 @@ Memory Usage: 278 MB — ~9% higher
 ### **Iteration 2 (3 cubes, 1 plane, 1 directional light, 2 point lights)**
 
 **Unity Built-In:**
+
 Render Time: 2.6ms (381 FPS)
 
 Memory Usage: 255 MB
 
 **Ray Tracing:**
+
 Render Time: 70.9ms (14.1 FPS) — ~27× slower
 
 Memory Usage: 280 MB — ~10% higher
@@ -90,8 +94,11 @@ It is obvious - ray tracer does much better job at creating photo-realistic rend
 **Ray-Tracing:**
 
 Rays per pixel (R);
+
 Number of pixels (P);
+
 Ray bounces (B);
+
 Scene objects (N);
 
 **Total complexity: O(P × R × B × N)**
@@ -99,8 +106,11 @@ Scene objects (N);
 **Rasterization (Unity built-in):**
 
 Total number of pixels (screen resolution) (P);
+
 Total number of vertices in scene (V);
+
 Number of triangles (T);
+
 Average overdraw factor (usually small constant: 1–4) (D);
 
 **Total Complexity ≈ O(V + T × A + P × D)**
