@@ -66,9 +66,9 @@ Note: my laptop will be on charge at all times.
 
 ### **Visual Quality Evaluation**
 
-![Screenshot_2025-05-06_040505](https://github.com/user-attachments/assets/3b8f965f-b4b6-4bed-8a34-11e09ccd1095)
+<img width="1148" alt="Снимок экрана 2025-05-24 в 20 19 49" src="https://github.com/user-attachments/assets/7f19d65c-07a8-471b-99a9-64e1ddb87956" />
+<img width="1069" alt="Снимок экрана 2025-05-24 в 20 19 16" src="https://github.com/user-attachments/assets/d5754b6f-01f3-43e1-bbfe-573696fe8260" />
 
-![Screenshot_2025-05-06_041543](https://github.com/user-attachments/assets/2c2ff8ea-0df6-4628-8945-ff2f68c63bd0)
 
 It is obvious - ray tracer does much better job at creating photo-realistic renders. It can be observed by how the light behaves in pictures above: Ray-tracer creates softer shadows, allows for environment contribution, creates natural reflections, diffuse. Also allows features like anti-aliasing, depth of field. But it does come at a high cost of calculating close to real-life light behaviour.
 
