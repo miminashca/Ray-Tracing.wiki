@@ -29,57 +29,40 @@ Operating System: macOS Sonoma
 
 Unity Version: Unity 6 6000.0.40f1 (LTS)
 
-<img width="300" alt="Снимок экрана 2025-05-05 в 22 36 06" src="https://github.com/user-attachments/assets/3d189e7d-e921-4fd5-a8d4-545395318a77" />
-
-
 ## **Test Scene setup**
 
 I made a scene ("TestScene"), where I conducted my evaluation. **It contains:**
 
 * **1 directional light** - used both by the shader, and by the standard rendering setup.
-* **2 point lights** - for second iteration. For testing my shader they will be represented by small spheres with emission (spheres don't add much computing complexity, as they are not "meshes" in my setup). For builtin - those will be typical point lights, provided by Unity.
-* **1 cube** for first iteration -> **3 cubes** for second iteration. I chose cubes - as they are already treated as meshes by the shader, but still moderate complexity and don't freeze out my laptop. Spheres are treated as meshes by Unity, and by my shader they are treated more as a "mathematical representation of a shape", thus the calculations are going to be different, and I am not sure if it will be a fair comparison. 
-* **1 plane** to have cubes standing on it, to see shadows, reflections.
+* **4 point lights** - for second iteration. For testing my shader they will be represented by small spheres with emission (spheres don't add much computing complexity, as they are not "meshes" in my setup). For builtin - those will be typical point lights, provided by Unity.
+* **1 plane** for first iteration -> **20 cubes + 1 plane** for last iteration. I chose cubes - as they are already treated as meshes by the shader, but still moderate complexity and don't freeze out my laptop. Spheres are treated as meshes by Unity, and by my shader they are treated more as a "mathematical representation of a shape", thus the calculations are going to be different, and I am not sure if it would be a fair comparison, so I decided not to use them.
 
 ## **Elapsed time**
 
-Each test-session takes same time for the clarity of testing. I run the setup for 30s straight each iteration. After that - I note down the stats, and process them.
+Each test-session takes same time (30s) for the clarity of testing. After that - I note down the stats, and process them.
 
 Note: my laptop will be on charge at all times.
 
 ## **Results**
 
-### **Iteration 1 (1 cube, 1 plane, 1 directional light)**
+### **FPS performance evaluation with increasing amount of cube meshes**
 
-**Unity Built-In:**
+![IMG_7769](https://github.com/user-attachments/assets/917dfb9a-5e9a-42c8-a103-402fb694b1e0)
 
-Render Time: 2.4ms (424 FPS)
+**Result:** Even with the simplest scene, ray tracing introduces significant performance overhead (15-1 FPS). The FPS drops exponentially despite the relatively slight increase in number of triangles (3k - 4.2k). This shows the cost of ray tracing’s physically accurate lighting model, even when geometry is minimal. Built-in renderer on the other side shows a good performance metrics (~330 FPS).
 
-Memory Usage: 254 MB
+### **FPS performance evaluation with increasing amount of lights**
 
-**Ray Tracing:**
+![IMG_7770](https://github.com/user-attachments/assets/056c1b28-bddb-43c7-b0cc-2c8f5cc4ab6a)
 
-Render Time: 38.9ms (25.7 FPS) — ~16× slower
+**Result:** Ray tracing FPS drops linearly (5 - 4.5 FPS). Same goes for built-in (330 - 270 FPS).
 
-Memory Usage: 278 MB — ~9% higher
+### **FPS performance evaluation with increasing resolution**
 
-**Result:** Even with the simplest scene, ray tracing introduces significant performance overhead. The FPS drops drastically despite the same number of triangles (3k). This shows the cost of ray tracing’s physically accurate lighting model, even when geometry is minimal.
+![IMG_7771](https://github.com/user-attachments/assets/1ec76a87-04a9-48a9-816e-36dc1951bdb3)
 
-### **Iteration 2 (3 cubes, 1 plane, 1 directional light, 2 point lights)**
+**Result:** Ray tracing FPS drops linearly (5 - 1 FPS). Same goes for built-in (315 - 115 FPS).
 
-**Unity Built-In:**
-
-Render Time: 2.6ms (381 FPS)
-
-Memory Usage: 255 MB
-
-**Ray Tracing:**
-
-Render Time: 70.9ms (14.1 FPS) — ~27× slower
-
-Memory Usage: 280 MB — ~10% higher
-
-**Result:** Adding lights and objects worsens performance more steeply for ray tracing. Despite fewer triangles (12.3k vs 15.9k), the ray-traced version is significantly slower, suggesting ray count, bounce handling, and lighting computations are the main bottlenecks.
 
 ### **Visual Quality Evaluation**
 
