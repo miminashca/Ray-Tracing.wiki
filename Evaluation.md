@@ -1,12 +1,12 @@
 # **Evaluation**
 
-This page provides an evaluation of the custom GPU Ray-Tracer developed in Unity compared to Unity's built-in renderer. The evaluation criteria focus on performance metrics and visual quality differences measured using built-in Unity tools: Unity Profiler and Unity Stats.
+This page provides an evaluation of performance of the custom GPU Ray-Tracer developed in Unity compared to Unity's built-in renderer. The evaluation criteria focus on performance metrics and visual quality differences measured using self-made FPS and triangle count tracking script.
 
 ## **Evaluation Criteria**
 
 The evaluation covers two main aspects:
 
-**Performance:** GPU and CPU memory usage, and render timings (measured in milliseconds per frame) across varying complexities.
+**Performance:** Render timings (measured in seconds per frame) across varying complexities.
 
 **Visual Quality:** Assessment based on clarity, realism, and overall rendering fidelity.
 
@@ -14,20 +14,20 @@ The evaluation covers two main aspects:
 
 To perform the evaluation, two scenarios were defined:
 
-**Scene Complexity Scaling:** Different numbers of light objects were tested in the scenes.
+**Scene Complexity Scaling:** Different numbers of lights and objects were tested in the scenes.
 
-**Mesh Complexity Scaling:** Evaluated the renderers' performance and image quality with different mesh complexities (triangles count).
+**Resolution:** Different basic resolutions were tested.
 
 ## **Tools Used**
 
-**Unity Profiler:** Provides detailed timing information on CPU/GPU load, draw calls, and memory usage.
+**FPS Tracker Script:** A script that displays triangle count and a 30-second countdown. Once the 30 seconds are up, it calculates and displays the average FPS over that period.
 
-**Unity Stats Window:** Offers quick runtime insights into FPS and triangles count.
+## **Hardware and Software Used**
+Computer: MacBook Pro M2, 13-inch (2022)
 
-## **Hardware Used**
-(I couldn't test it on MacBook - Unity's GPU profiler said it's not going to work there. So I borrowed my friend's Windows laptop)
+Operating System: macOS Sonoma
 
-LENOVO LOQ 15APH8 - 15.6 inch - AMD Ryzen 7 - 16 GB - 512 GB - GeForce RTX 4060
+Unity Version: Unity 6 6000.0.40f1 (LTS)
 
 <img width="300" alt="Снимок экрана 2025-05-05 в 22 36 06" src="https://github.com/user-attachments/assets/3d189e7d-e921-4fd5-a8d4-545395318a77" />
 
