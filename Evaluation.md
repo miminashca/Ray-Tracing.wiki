@@ -36,6 +36,7 @@ I made a scene ("TestScene"), where I conducted my evaluation. **It contains:**
 * **1 directional light** - used both by the shader, and by the standard rendering setup.
 * **4 point lights** - for second iteration. For testing my shader they will be represented by small spheres with emission (spheres don't add much computing complexity, as they are not "meshes" in my setup). For builtin - those will be typical point lights, provided by Unity.
 * **1 plane** for first iteration -> **20 cubes + 1 plane** for last iteration. 
+
 I chose cubes - as they are already treated as meshes by the shader, but still moderate complexity and don't freeze out my laptop. Spheres are treated as meshes by Unity, and by my shader they are treated more as a "mathematical representation of a shape", thus the calculations are going to be different, and I am not sure if it would be a fair comparison, so I decided not to use them.
 
 ## **Elapsed time**
