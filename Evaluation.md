@@ -49,19 +49,19 @@ Note: my laptop will be on charge at all times.
 
 ### **FPS performance evaluation with increasing amount of cube meshes**
 
-![IMG_7769](https://github.com/user-attachments/assets/917dfb9a-5e9a-42c8-a103-402fb694b1e0)
+<img width="870" alt="Снимок экрана 2025-05-28 в 14 08 12" src="https://github.com/user-attachments/assets/ecfab344-a1cf-4bb7-82ad-35fe6b3bdd56" />
 
-**Result:** Even with the simplest scene, ray tracing introduces significant performance overhead (15-1 FPS). The FPS drops exponentially despite the relatively slight increase in number of triangles (3k - 4.2k). This shows the cost of ray tracing’s physically accurate lighting model, even when geometry is minimal. Built-in renderer on the other side shows a good performance metrics (~330 FPS).
+**Result:** Even with the simplest scene, ray tracing introduces significant performance overhead with exponential drop (15-1 FPS), despite the relatively slight increase in number of triangles (3k - 4.2k). This shows the cost of ray tracing’s physically accurate lighting model, even when geometry is minimal. Built-in renderer on the other side shows a good performance metrics (~330 FPS), with slight linear drop (336-326 FPS).
 
 ### **FPS performance evaluation with increasing amount of lights**
 
-![IMG_7770](https://github.com/user-attachments/assets/056c1b28-bddb-43c7-b0cc-2c8f5cc4ab6a)
+<img width="815" alt="Снимок экрана 2025-05-28 в 14 08 28" src="https://github.com/user-attachments/assets/bef4b22d-dc65-43a5-a84e-3a2d548d4523" />
 
 **Result:** Ray tracing FPS drops linearly (5 - 4.5 FPS). Same goes for built-in (330 - 270 FPS).
 
 ### **FPS performance evaluation with increasing resolution**
 
-![IMG_7771](https://github.com/user-attachments/assets/1ec76a87-04a9-48a9-816e-36dc1951bdb3)
+<img width="819" alt="Снимок экрана 2025-05-28 в 14 08 37" src="https://github.com/user-attachments/assets/7b8286b5-0b5a-4b92-904e-5e71a72da1f3" />
 
 **Result:** Ray tracing FPS drops linearly (5 - 1 FPS). Same goes for built-in (315 - 115 FPS).
 
