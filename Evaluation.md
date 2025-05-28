@@ -101,3 +101,7 @@ Average overdraw factor (usually small constant: 1–4) (D);
 **Total Complexity ≈ O(V + T × A + P × D)**
 
 Rasterization is several times cheaper in complexity — which explains its privilege in efficiency.
+
+## **Conclusion**
+
+In conclusion, the performance evaluation, as visualized by the accompanying graphs, decisively demonstrates the cost of real-life rendering of Ray-Tracing. The data clearly illustrates the significant increase in render times of Ray-Tracing, compared to Unity's built-in renderer, especially as mesh complexity in scene increases.
